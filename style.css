@@ -1,0 +1,49 @@
+/* Selects all elements */
+* {
+    box-sizing: border-box;
+/*make padding & border sizes within the size*/
+
+}
+body{
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: hsl(212, 45%, 89%);
+
+}
+.ima{
+    border-radius: 10px;
+    max-width: 100%;
+    /*to make it fit to the card size*/
+    display: block;
+    /*is inline as default leaving a space under
+    that I make it "block" to remove spaces*/
+}
+.art{
+    border-radius: 20px;
+    background-color: #fff;
+    width:100%;
+    max-width: 320px;
+    /* width shoud be 100% to fit smaller 
+    screens, and it's a 320px wide as max width*/
+    padding: 15px;
+}
+h1{
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    color: hsl(218, 44%, 22%);
+    padding: 20px;
+    margin: 0;
+}
+p{
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    color: hsl(216, 15%, 48%);
+    padding: 5px 20px 25px 20px;
+    margin: 0;
+}
