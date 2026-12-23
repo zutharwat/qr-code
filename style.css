@@ -1,7 +1,7 @@
 /* Selects all elements */
 * {
     box-sizing: border-box;
-/*make padding & border sizes within the size*/
+/* Apply border-box to every element, so padding and border are included in the set width */
 
 }
 body{
@@ -12,16 +12,17 @@ body{
     height: 100vh;
     margin: 0;
     background-color: hsl(212, 45%, 89%);
-
+/* Flex + 100vh centers the card both horizontally and vertically */
 }
+
 .ima{
     border-radius: 10px;
     max-width: 100%;
-    /*to make it fit to the card size*/
+/* Never wider than the card, so the image scales down on small screens */
     display: block;
-    /*is inline as default leaving a space under
-    that I make it "block" to remove spaces*/
+/* Images are inline by default and leave a small gap below; block removes it */
 }
+
 .art{
     border-radius: 20px;
     background-color: #fff;
@@ -31,6 +32,7 @@ body{
     screens, and it's a 320px wide as max width*/
     padding: 15px;
 }
+
 h1{
     font-size: 22px;
     font-weight: 700;
@@ -38,7 +40,9 @@ h1{
     color: hsl(218, 44%, 22%);
     padding: 20px;
     margin: 0;
+/* Reset default margins and control spacing with padding */
 }
+
 p{
     font-size: 15px;
     font-weight: 400;
@@ -46,4 +50,5 @@ p{
     color: hsl(216, 15%, 48%);
     padding: 5px 20px 25px 20px;
     margin: 0;
+/* Reset default margins and control spacing with padding */
 }
